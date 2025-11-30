@@ -1,0 +1,15 @@
+/home/mihai/Universitate/semestrul7/PAD/PostMaker/DAL/bin/Debug/net9.0/DAL.deps.json
+/home/mihai/Universitate/semestrul7/PAD/PostMaker/DAL/bin/Debug/net9.0/DAL.dll
+/home/mihai/Universitate/semestrul7/PAD/PostMaker/DAL/bin/Debug/net9.0/DAL.pdb
+/home/mihai/Universitate/semestrul7/PAD/PostMaker/DAL/bin/Debug/net9.0/Domain.dll
+/home/mihai/Universitate/semestrul7/PAD/PostMaker/DAL/bin/Debug/net9.0/Domain.pdb
+/home/mihai/Universitate/semestrul7/PAD/PostMaker/DAL/obj/Debug/net9.0/DAL.csproj.AssemblyReference.cache
+/home/mihai/Universitate/semestrul7/PAD/PostMaker/DAL/obj/Debug/net9.0/DAL.GeneratedMSBuildEditorConfig.editorconfig
+/home/mihai/Universitate/semestrul7/PAD/PostMaker/DAL/obj/Debug/net9.0/DAL.AssemblyInfoInputs.cache
+/home/mihai/Universitate/semestrul7/PAD/PostMaker/DAL/obj/Debug/net9.0/DAL.AssemblyInfo.cs
+/home/mihai/Universitate/semestrul7/PAD/PostMaker/DAL/obj/Debug/net9.0/DAL.csproj.CoreCompileInputs.cache
+/home/mihai/Universitate/semestrul7/PAD/PostMaker/DAL/obj/Debug/net9.0/DAL.csproj.Up2Date
+/home/mihai/Universitate/semestrul7/PAD/PostMaker/DAL/obj/Debug/net9.0/DAL.dll
+/home/mihai/Universitate/semestrul7/PAD/PostMaker/DAL/obj/Debug/net9.0/refint/DAL.dll
+/home/mihai/Universitate/semestrul7/PAD/PostMaker/DAL/obj/Debug/net9.0/DAL.pdb
+/home/mihai/Universitate/semestrul7/PAD/PostMaker/DAL/obj/Debug/net9.0/ref/DAL.dll

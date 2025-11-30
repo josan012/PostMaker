@@ -1,0 +1,5 @@
+/home/mihai/Universitate/semestrul7/PAD/PostMaker/PostMakerDatabase/bin/Debug/PostMakerDatabase.dacpac
+/home/mihai/Universitate/semestrul7/PAD/PostMaker/PostMakerDatabase/obj/Debug/Model.xml
+/home/mihai/Universitate/semestrul7/PAD/PostMaker/PostMakerDatabase/obj/Debug/refactor.xml
+/home/mihai/Universitate/semestrul7/PAD/PostMaker/PostMakerDatabase/obj/Debug/postdeploy.sql
+/home/mihai/Universitate/semestrul7/PAD/PostMaker/PostMakerDatabase/obj/Debug/predeploy.sql

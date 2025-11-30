@@ -1,0 +1,7 @@
+CREATE TABLE [dbo].[Post]
+(
+  [Id] INT IDENTITY(1,1) PRIMARY KEY,
+  [Author] NVARCHAR(50),
+  [Content] NVARCHAR(1000),
+  [Created] DATETIME DEFAULT GETDATE()
+)
