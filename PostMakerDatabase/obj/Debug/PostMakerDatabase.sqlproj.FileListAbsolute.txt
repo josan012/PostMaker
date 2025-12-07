@@ -1,5 +1,10 @@
-/home/mihai/Universitate/semestrul7/PAD/PostMaker/PostMakerDatabase/bin/Debug/PostMakerDatabase.dacpac
-/home/mihai/Universitate/semestrul7/PAD/PostMaker/PostMakerDatabase/obj/Debug/Model.xml
-/home/mihai/Universitate/semestrul7/PAD/PostMaker/PostMakerDatabase/obj/Debug/refactor.xml
-/home/mihai/Universitate/semestrul7/PAD/PostMaker/PostMakerDatabase/obj/Debug/postdeploy.sql
-/home/mihai/Universitate/semestrul7/PAD/PostMaker/PostMakerDatabase/obj/Debug/predeploy.sql
+C:\PAD\PostMakerDatabase\bin\Debug\PostMakerDatabase.dacpac
+C:\PAD\PostMakerDatabase\bin\Debug\PostMakerDatabase.dll
+C:\PAD\PostMakerDatabase\bin\Debug\PostMakerDatabase.pdb
+C:\PAD\PostMakerDatabase\obj\Debug\PostMakerDatabase.sqlproj.AssemblyReference.cache
+C:\PAD\PostMakerDatabase\obj\Debug\PostMakerDatabase.dll
+C:\PAD\PostMakerDatabase\obj\Debug\PostMakerDatabase.pdb
+C:\PAD\PostMakerDatabase\obj\Debug\Model.xml
+C:\PAD\PostMakerDatabase\obj\Debug\refactor.xml
+C:\PAD\PostMakerDatabase\obj\Debug\postdeploy.sql
+C:\PAD\PostMakerDatabase\obj\Debug\predeploy.sql

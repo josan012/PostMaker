@@ -1,25 +1,31 @@
 {
   "format": 1,
   "restore": {
-    "/home/mihai/Universitate/semestrul7/PAD/PostMaker/DataContract/DataContract.csproj": {}
+    "C:\\PAD\\DataContract\\DataContract.csproj": {}
   },
   "projects": {
-    "/home/mihai/Universitate/semestrul7/PAD/PostMaker/DataContract/DataContract.csproj": {
+    "C:\\PAD\\DataContract\\DataContract.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/DataContract/DataContract.csproj",
+        "projectUniqueName": "C:\\PAD\\DataContract\\DataContract.csproj",
         "projectName": "DataContract",
-        "projectPath": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/DataContract/DataContract.csproj",
-        "packagesPath": "/home/mihai/.nuget/packages/",
-        "outputPath": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/DataContract/obj/",
+        "projectPath": "C:\\PAD\\DataContract\\DataContract.csproj",
+        "packagesPath": "C:\\Users\\mihai\\.nuget\\packages\\",
+        "outputPath": "C:\\PAD\\DataContract\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "/home/mihai/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\mihai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -54,22 +60,12 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "downloadDependencies": [
-            {
-              "name": "Microsoft.AspNetCore.App.Ref",
-              "version": "[9.0.11, 9.0.11]"
-            },
-            {
-              "name": "Microsoft.NETCore.App.Ref",
-              "version": "[9.0.11, 9.0.11]"
-            }
-          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/mihai/.dotnet/sdk/10.0.100/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

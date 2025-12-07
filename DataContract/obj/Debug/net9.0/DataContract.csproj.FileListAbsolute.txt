@@ -9,3 +9,15 @@
 /home/mihai/Universitate/semestrul7/PAD/PostMaker/DataContract/obj/Debug/net9.0/refint/DataContract.dll
 /home/mihai/Universitate/semestrul7/PAD/PostMaker/DataContract/obj/Debug/net9.0/DataContract.pdb
 /home/mihai/Universitate/semestrul7/PAD/PostMaker/DataContract/obj/Debug/net9.0/ref/DataContract.dll
+C:\PAD\DataContract\bin\Debug\net9.0\DataContract.deps.json
+C:\PAD\DataContract\bin\Debug\net9.0\DataContract.dll
+C:\PAD\DataContract\bin\Debug\net9.0\DataContract.pdb
+C:\PAD\DataContract\obj\Debug\net9.0\DataContract.GeneratedMSBuildEditorConfig.editorconfig
+C:\PAD\DataContract\obj\Debug\net9.0\DataContract.AssemblyInfoInputs.cache
+C:\PAD\DataContract\obj\Debug\net9.0\DataContract.AssemblyInfo.cs
+C:\PAD\DataContract\obj\Debug\net9.0\DataContract.csproj.CoreCompileInputs.cache
+C:\PAD\DataContract\obj\Debug\net9.0\DataContract.sourcelink.json
+C:\PAD\DataContract\obj\Debug\net9.0\DataContract.dll
+C:\PAD\DataContract\obj\Debug\net9.0\refint\DataContract.dll
+C:\PAD\DataContract\obj\Debug\net9.0\DataContract.pdb
+C:\PAD\DataContract\obj\Debug\net9.0\ref\DataContract.dll

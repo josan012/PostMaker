@@ -1,5 +1,8 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11222.15
+MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PostMaker", "PostMaker\PostMaker.csproj", "{67D0DB35-9C35-4D00-8072-47FF46FDD651}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BLL", "BLL\BLL.csproj", "{67EB8282-A12E-497C-BB5C-E0BD53C83B46}"
@@ -10,7 +13,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataContract", "DataContrac
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Domain", "Domain\Domain.csproj", "{6F461F22-F12C-4253-AE34-4FB3CA525C93}"
 EndProject
-Project("{42EA0DBD-9CF1-443E-919E-BE9C484E4577}") = "PostMakerDatabase", "PostMakerDatabase\PostMakerDatabase.sqlproj", "{1A6D13D0-1C1E-40B8-8257-4BAD2A870714}"
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "PostMakerDatabase", "PostMakerDatabase\PostMakerDatabase.sqlproj", "{AA561749-BB38-4DF7-840C-D3FFC67B0167}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -38,9 +41,17 @@ Global
 		{6F461F22-F12C-4253-AE34-4FB3CA525C93}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{6F461F22-F12C-4253-AE34-4FB3CA525C93}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{6F461F22-F12C-4253-AE34-4FB3CA525C93}.Release|Any CPU.Build.0 = Release|Any CPU
-		{1A6D13D0-1C1E-40B8-8257-4BAD2A870714}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{1A6D13D0-1C1E-40B8-8257-4BAD2A870714}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{1A6D13D0-1C1E-40B8-8257-4BAD2A870714}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{1A6D13D0-1C1E-40B8-8257-4BAD2A870714}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AA561749-BB38-4DF7-840C-D3FFC67B0167}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA561749-BB38-4DF7-840C-D3FFC67B0167}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA561749-BB38-4DF7-840C-D3FFC67B0167}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{AA561749-BB38-4DF7-840C-D3FFC67B0167}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA561749-BB38-4DF7-840C-D3FFC67B0167}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AA561749-BB38-4DF7-840C-D3FFC67B0167}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6CF0B727-43D2-45B5-B56E-F3EE6050C223}
 	EndGlobalSection
 EndGlobal

@@ -1,39 +1,45 @@
 {
   "format": 1,
   "restore": {
-    "/home/mihai/Universitate/semestrul7/PAD/PostMaker/PostMaker/PostMaker.csproj": {}
+    "C:\\PAD\\PostMaker\\PostMaker.csproj": {}
   },
   "projects": {
-    "/home/mihai/Universitate/semestrul7/PAD/PostMaker/BLL/BLL.csproj": {
+    "C:\\PAD\\BLL\\BLL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/BLL/BLL.csproj",
+        "projectUniqueName": "C:\\PAD\\BLL\\BLL.csproj",
         "projectName": "BLL",
-        "projectPath": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/BLL/BLL.csproj",
-        "packagesPath": "/home/mihai/.nuget/packages/",
-        "outputPath": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/BLL/obj/",
+        "projectPath": "C:\\PAD\\BLL\\BLL.csproj",
+        "packagesPath": "C:\\Users\\mihai\\.nuget\\packages\\",
+        "outputPath": "C:\\PAD\\BLL\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "/home/mihai/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\mihai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "/home/mihai/Universitate/semestrul7/PAD/PostMaker/DAL/DAL.csproj": {
-                "projectPath": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/DAL/DAL.csproj"
+              "C:\\PAD\\DAL\\DAL.csproj": {
+                "projectPath": "C:\\PAD\\DAL\\DAL.csproj"
               },
-              "/home/mihai/Universitate/semestrul7/PAD/PostMaker/DataContract/DataContract.csproj": {
-                "projectPath": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/DataContract/DataContract.csproj"
+              "C:\\PAD\\DataContract\\DataContract.csproj": {
+                "projectPath": "C:\\PAD\\DataContract\\DataContract.csproj"
               },
-              "/home/mihai/Universitate/semestrul7/PAD/PostMaker/Domain/Domain.csproj": {
-                "projectPath": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/Domain/Domain.csproj"
+              "C:\\PAD\\Domain\\Domain.csproj": {
+                "projectPath": "C:\\PAD\\Domain\\Domain.csproj"
               }
             }
           }
@@ -64,49 +70,45 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "downloadDependencies": [
-            {
-              "name": "Microsoft.AspNetCore.App.Ref",
-              "version": "[9.0.11, 9.0.11]"
-            },
-            {
-              "name": "Microsoft.NETCore.App.Ref",
-              "version": "[9.0.11, 9.0.11]"
-            }
-          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/mihai/.dotnet/sdk/10.0.100/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "/home/mihai/Universitate/semestrul7/PAD/PostMaker/DAL/DAL.csproj": {
+    "C:\\PAD\\DAL\\DAL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/DAL/DAL.csproj",
+        "projectUniqueName": "C:\\PAD\\DAL\\DAL.csproj",
         "projectName": "DAL",
-        "projectPath": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/DAL/DAL.csproj",
-        "packagesPath": "/home/mihai/.nuget/packages/",
-        "outputPath": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/DAL/obj/",
+        "projectPath": "C:\\PAD\\DAL\\DAL.csproj",
+        "packagesPath": "C:\\Users\\mihai\\.nuget\\packages\\",
+        "outputPath": "C:\\PAD\\DAL\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "/home/mihai/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\mihai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "/home/mihai/Universitate/semestrul7/PAD/PostMaker/Domain/Domain.csproj": {
-                "projectPath": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/Domain/Domain.csproj"
+              "C:\\PAD\\Domain\\Domain.csproj": {
+                "projectPath": "C:\\PAD\\Domain\\Domain.csproj"
               }
             }
           }
@@ -147,41 +149,37 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "downloadDependencies": [
-            {
-              "name": "Microsoft.AspNetCore.App.Ref",
-              "version": "[9.0.11, 9.0.11]"
-            },
-            {
-              "name": "Microsoft.NETCore.App.Ref",
-              "version": "[9.0.11, 9.0.11]"
-            }
-          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/mihai/.dotnet/sdk/10.0.100/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "/home/mihai/Universitate/semestrul7/PAD/PostMaker/DataContract/DataContract.csproj": {
+    "C:\\PAD\\DataContract\\DataContract.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/DataContract/DataContract.csproj",
+        "projectUniqueName": "C:\\PAD\\DataContract\\DataContract.csproj",
         "projectName": "DataContract",
-        "projectPath": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/DataContract/DataContract.csproj",
-        "packagesPath": "/home/mihai/.nuget/packages/",
-        "outputPath": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/DataContract/obj/",
+        "projectPath": "C:\\PAD\\DataContract\\DataContract.csproj",
+        "packagesPath": "C:\\Users\\mihai\\.nuget\\packages\\",
+        "outputPath": "C:\\PAD\\DataContract\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "/home/mihai/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\mihai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -216,41 +214,37 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "downloadDependencies": [
-            {
-              "name": "Microsoft.AspNetCore.App.Ref",
-              "version": "[9.0.11, 9.0.11]"
-            },
-            {
-              "name": "Microsoft.NETCore.App.Ref",
-              "version": "[9.0.11, 9.0.11]"
-            }
-          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/mihai/.dotnet/sdk/10.0.100/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "/home/mihai/Universitate/semestrul7/PAD/PostMaker/Domain/Domain.csproj": {
+    "C:\\PAD\\Domain\\Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/Domain/Domain.csproj",
+        "projectUniqueName": "C:\\PAD\\Domain\\Domain.csproj",
         "projectName": "Domain",
-        "projectPath": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/Domain/Domain.csproj",
-        "packagesPath": "/home/mihai/.nuget/packages/",
-        "outputPath": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/Domain/obj/",
+        "projectPath": "C:\\PAD\\Domain\\Domain.csproj",
+        "packagesPath": "C:\\Users\\mihai\\.nuget\\packages\\",
+        "outputPath": "C:\\PAD\\Domain\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "/home/mihai/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\mihai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -285,52 +279,48 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "downloadDependencies": [
-            {
-              "name": "Microsoft.AspNetCore.App.Ref",
-              "version": "[9.0.11, 9.0.11]"
-            },
-            {
-              "name": "Microsoft.NETCore.App.Ref",
-              "version": "[9.0.11, 9.0.11]"
-            }
-          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/mihai/.dotnet/sdk/10.0.100/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "/home/mihai/Universitate/semestrul7/PAD/PostMaker/PostMaker/PostMaker.csproj": {
+    "C:\\PAD\\PostMaker\\PostMaker.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/PostMaker/PostMaker.csproj",
+        "projectUniqueName": "C:\\PAD\\PostMaker\\PostMaker.csproj",
         "projectName": "PostMaker",
-        "projectPath": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/PostMaker/PostMaker.csproj",
-        "packagesPath": "/home/mihai/.nuget/packages/",
-        "outputPath": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/PostMaker/obj/",
+        "projectPath": "C:\\PAD\\PostMaker\\PostMaker.csproj",
+        "packagesPath": "C:\\Users\\mihai\\.nuget\\packages\\",
+        "outputPath": "C:\\PAD\\PostMaker\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "/home/mihai/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\mihai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "/home/mihai/Universitate/semestrul7/PAD/PostMaker/BLL/BLL.csproj": {
-                "projectPath": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/BLL/BLL.csproj"
+              "C:\\PAD\\BLL\\BLL.csproj": {
+                "projectPath": "C:\\PAD\\BLL\\BLL.csproj"
               },
-              "/home/mihai/Universitate/semestrul7/PAD/PostMaker/DataContract/DataContract.csproj": {
-                "projectPath": "/home/mihai/Universitate/semestrul7/PAD/PostMaker/DataContract/DataContract.csproj"
+              "C:\\PAD\\DataContract\\DataContract.csproj": {
+                "projectPath": "C:\\PAD\\DataContract\\DataContract.csproj"
               }
             }
           }
@@ -361,20 +351,6 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "downloadDependencies": [
-            {
-              "name": "Microsoft.AspNetCore.App.Ref",
-              "version": "[9.0.11, 9.0.11]"
-            },
-            {
-              "name": "Microsoft.NETCore.App.Host.linux-x64",
-              "version": "[9.0.11, 9.0.11]"
-            },
-            {
-              "name": "Microsoft.NETCore.App.Ref",
-              "version": "[9.0.11, 9.0.11]"
-            }
-          ],
           "frameworkReferences": {
             "Microsoft.AspNetCore.App": {
               "privateAssets": "none"
@@ -383,7 +359,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/mihai/.dotnet/sdk/10.0.100/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
