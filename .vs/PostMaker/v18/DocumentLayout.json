@@ -1,7 +1,12 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\PAD\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AA561749-BB38-4DF7-840C-D3FFC67B0167}|PostMakerDatabase\\PostMakerDatabase.sqlproj|C:\\PAD\\PostMakerDatabase\\Directory.Build.props||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA561749-BB38-4DF7-840C-D3FFC67B0167}|PostMakerDatabase\\PostMakerDatabase.sqlproj|solutionrelative:PostMakerDatabase\\Directory.Build.props||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,11 +14,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Directory.Build.props",
+              "DocumentMoniker": "C:\\PAD\\PostMakerDatabase\\Directory.Build.props",
+              "RelativeDocumentMoniker": "PostMakerDatabase\\Directory.Build.props",
+              "ToolTip": "C:\\PAD\\PostMakerDatabase\\Directory.Build.props",
+              "RelativeToolTip": "PostMakerDatabase\\Directory.Build.props",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-12-08T12:58:00.156Z",
+              "EditorCaption": ""
             }
           ]
         }

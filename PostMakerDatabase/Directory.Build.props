@@ -1,0 +1,7 @@
+<Project>
+  <!-- Add TargetFramework for the PostMakerDatabase project without editing the .sqlproj directly.
+       This ensures MSBuild/NuGet restore produce assets for the requested TFM. -->
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+  </PropertyGroup>
+</Project>

@@ -3,11 +3,8 @@
   "WorkspaceRootPath": "C:\\PAD\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|PostMakerDatabase||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AA561749-BB38-4DF7-840C-D3FFC67B0167}|PostMakerDatabase\\PostMakerDatabase.sqlproj|C:\\PAD\\PostMakerDatabase\\PostMakerDatabase.sqlproj||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|0032459b-05d4-453a-8918-372d533c7e42",
-      "RelativeMoniker": "D:0:0:{AA561749-BB38-4DF7-840C-D3FFC67B0167}|PostMakerDatabase\\PostMakerDatabase.sqlproj|solutionrelative:PostMakerDatabase\\PostMakerDatabase.sqlproj||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|0032459b-05d4-453a-8918-372d533c7e42"
+      "AbsoluteMoniker": "D:0:0:{AA561749-BB38-4DF7-840C-D3FFC67B0167}|PostMakerDatabase\\PostMakerDatabase.sqlproj|C:\\PAD\\PostMakerDatabase\\Directory.Build.props||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA561749-BB38-4DF7-840C-D3FFC67B0167}|PostMakerDatabase\\PostMakerDatabase.sqlproj|solutionrelative:PostMakerDatabase\\Directory.Build.props||{8B382828-6202-11D1-8870-0000F87579D2}"
     }
   ],
   "DocumentGroupContainers": [
@@ -17,18 +14,23 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "PostMakerDatabase",
-              "DocumentMoniker": "C:\\PAD\\PostMakerDatabase\\PostMakerDatabase.sqlproj",
-              "RelativeDocumentMoniker": "PostMakerDatabase\\PostMakerDatabase.sqlproj",
-              "ToolTip": "C:\\PAD\\PostMakerDatabase\\PostMakerDatabase.sqlproj",
-              "RelativeToolTip": "PostMakerDatabase\\PostMakerDatabase.sqlproj",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-12-07T12:44:13.49Z",
+              "Title": "Directory.Build.props",
+              "DocumentMoniker": "C:\\PAD\\PostMakerDatabase\\Directory.Build.props",
+              "RelativeDocumentMoniker": "PostMakerDatabase\\Directory.Build.props",
+              "ToolTip": "C:\\PAD\\PostMakerDatabase\\Directory.Build.props",
+              "RelativeToolTip": "PostMakerDatabase\\Directory.Build.props",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-12-08T12:58:00.156Z",
               "EditorCaption": ""
             }
           ]

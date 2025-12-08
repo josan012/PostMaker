@@ -60,4 +60,7 @@
   <ItemGroup>
     <Build Include="Post.sql" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Directory.Build.props" />
+  </ItemGroup>
 </Project>

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PostMaker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c538c28355842a51ba829a0c0278ee7f2dda17a6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ad212b7a64d2df034091821e593e7629aec66012")]
 [assembly: System.Reflection.AssemblyProductAttribute("PostMaker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PostMaker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
